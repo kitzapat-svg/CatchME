@@ -1,0 +1,31 @@
+{
+  "name": "catchme-cloudflare",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CatchME — Medication Error Cat B Quick Reporter (React + TypeScript + Vite + Cloudflare Pages Functions + D1)",
+  "scripts": {
+    "dev": "vite",
+    "dev:cf": "wrangler pages dev dist --d1=DB=catchme-db --local",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "db:migrate:local": "wrangler d1 migrations apply catchme-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply catchme-db --remote",
+    "deploy": "npm run build && wrangler pages deploy dist"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.9",
+    "wrangler": "^4.8.0"
+  }
+}
