@@ -1,0 +1,9 @@
+name = "catchme"
+compatibility_date = "2025-04-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "catchme-db"
+database_id = "652bd6d4-17b8-4a7b-91ba-cda03dea0c40"
+migrations_dir = "migrations"
